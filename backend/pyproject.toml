@@ -4,13 +4,13 @@ version = "0.1.0"
 description = "Pulse — incident orchestration API, Events ingest and escalation workers"
 requires-python = ">=3.13,<3.14"
 dependencies = [
-    "django==6.1.3",
+    "django==6.1.4",
     "djangorestframework==3.18.3",
     "drf-spectacular==0.30.0",
     "django-filter==26.2",
     "django-cors-headers==4.9.0",
     "celery[redis]==5.7.0",
-    "psycopg[binary]==3.3.8",
+    "psycopg[binary]==3.3.9",
     "dj-database-url==3.1.2",
     "gunicorn==26.2.0",
     "whitenoise==6.12.0",
@@ -26,8 +26,8 @@ dev = [
     "pytest-cov==7.1.0",
     "factory-boy==3.3.3",
     "time-machine==3.6.0",
-    "hypothesis==6.170.15",
-    "ruff==0.17.4",
+    "hypothesis==6.170.27",
+    "ruff==0.17.6",
     "mypy==2.4.1",
     "django-stubs[compatible-mypy]==6.1.2",
     "djangorestframework-stubs==3.18.2",
